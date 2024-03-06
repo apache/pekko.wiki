@@ -8,7 +8,14 @@ Apache Pekko 1.1.0-M1 contains all the changes that have been released in the [1
 
 The Stream API has been updated to add some extra functions. 
 
-* collectFirst API added ([PR984](https://github.com/apache/incubator-pekko/pull/984))
+* add collectFirst stream operator ([PR984](https://github.com/apache/incubator-pekko/pull/984))
+* add collectWhile stream operator ([PR957](https://github.com/apache/incubator-pekko/pull/957))
+* add dimap stream operator ([PR942](https://github.com/apache/incubator-pekko/pull/942))
+* add flatten stream operator ([PR937](https://github.com/apache/incubator-pekko/pull/937))
+* add mapAsyncPartitioned / mapAsyncPartitionedUnordered stream operators ([PR561](https://github.com/apache/incubator-pekko/pull/561))
+* add mapWithResource stream operator ([PR931](https://github.com/apache/incubator-pekko/pull/931))
+* add onErrorComplete stream operator ([PR913](https://github.com/apache/incubator-pekko/pull/913))
+* add support for `for` comprehensions ([PR935](https://github.com/apache/incubator-pekko/pull/935))
 
 [Add More Details]
 
@@ -20,7 +27,8 @@ The Stream API has been updated to add some extra functions.
 
 * Classic Remoting was updated to use Netty 4 instead of Netty 3 ([PR643](https://github.com/apache/incubator-pekko/pull/643))
 * pekko-multi-node-testkit was changed to use Netty 4 instead of Netty 3 ([PR539](https://github.com/apache/incubator-pekko/pull/539))
-* Some performance changes in the Stream code ([PR48](https://github.com/apache/incubator-pekko/pull/48), [PR49](https://github.com/apache/incubator-pekko/pull/49))
+* add junit5 support to pekko-testkit-typed ([PR751](https://github.com/apache/incubator-pekko/pull/751))
+* Some performance changes in the Stream code ([PR48](https://github.com/apache/incubator-pekko/pull/48), [PR49](https://github.com/apache/incubator-pekko/pull/49), [PR278](https://github.com/apache/incubator-pekko/pull/278), [PR363](https://github.com/apache/incubator-pekko/pull/363), [PR408](https://github.com/apache/incubator-pekko/pull/408), [PR983](https://github.com/apache/incubator-pekko/pull/983))
 
 ## Dependency Changes
 
