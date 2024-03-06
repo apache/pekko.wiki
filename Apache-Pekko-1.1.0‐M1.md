@@ -35,6 +35,7 @@ The Stream API has been updated to add some extra functions.
 
 ## Other Changes
 
+* Scala 2 inline optimizer has been enabled
 * Classic Remoting was updated to use Netty 4 instead of Netty 3 ([PR643](https://github.com/apache/incubator-pekko/pull/643))
 * pekko-multi-node-testkit was changed to use Netty 4 instead of Netty 3 ([PR539](https://github.com/apache/incubator-pekko/pull/539))
 * add junit5 support to pekko-testkit-typed ([PR751](https://github.com/apache/incubator-pekko/pull/751))
