@@ -1,0 +1,32 @@
+Draft Release notes for Apache Pekko 1.1.0-M1. See [Milestone](https://github.com/apache/incubator-pekko/milestone/2?closed=1) for fuller list of changes.
+
+## 1.0.x changes
+
+Apache Pekko 1.1.0-M1 contains all the changes that have been released in the [1.0.x patches](https://pekko.apache.org/docs/pekko/current/release-notes/index.html), with the exception of the changes to support interacting with Akka remote and cluster instances ([PR765](https://github.com/apache/incubator-pekko/pull/765), [PR1112](https://github.com/apache/incubator-pekko/pull/1112)).
+
+## Additional APIs
+
+The Stream API has been updated to add some extra functions. 
+
+* collectFirst API added ([PR984](https://github.com/apache/incubator-pekko/pull/984))
+
+[Add More Details]
+
+## Removed
+
+* The pekko-protobuf jar is no longer published. The pekko-protobuf-v3 jar is still published ([PR489](https://github.com/apache/incubator-pekko/pull/489))
+
+## Other Changes
+
+* Classic Remoting was updated to use Netty 4 instead of Netty 3 ([PR643](https://github.com/apache/incubator-pekko/pull/643))
+* pekko-multi-node-testkit was changed to use Netty 4 instead of Netty 3 ([PR539](https://github.com/apache/incubator-pekko/pull/539))
+* Some performance changes in the Stream code ([PR48](https://github.com/apache/incubator-pekko/pull/48), [PR49](https://github.com/apache/incubator-pekko/pull/49))
+
+## Dependency Changes
+
+Most of the dependency changes are small patch level upgrades. Some exceptions include:
+
+* The protobuf-java code that is shaded and released as pekko-protobuf-v3 has been upgraded to protobuf-java 3.25.2
+* slf4j was updated to v2 ([PR748](https://github.com/apache/incubator-pekko/pull/748))
+
+
