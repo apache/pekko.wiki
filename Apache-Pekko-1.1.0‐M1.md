@@ -4,7 +4,13 @@ Draft Release notes for Apache Pekko 1.1.0-M1. See [Milestone](https://github.co
 
 Apache Pekko 1.1.0-M1 contains all the changes that have been released in the [1.0.x patches](https://pekko.apache.org/docs/pekko/current/release-notes/index.html), with the exception of the changes to support interacting with Akka remote and cluster instances ([PR765](https://github.com/apache/incubator-pekko/pull/765), [PR1112](https://github.com/apache/incubator-pekko/pull/1112)).
 
+## Bug Fixes
+
+* in TlsActor, flush data to user only after handshake has finished ([PR1128](https://github.com/apache/incubator-pekko/pull/1128))
+
 ## Additional APIs
+
+* Add asInputStream to ByteString ([PR1085](https://github.com/apache/incubator-pekko/pull/1085))
 
 The Stream API has been updated to add some extra functions. 
 
@@ -12,10 +18,14 @@ The Stream API has been updated to add some extra functions.
 * add collectWhile stream operator ([PR957](https://github.com/apache/incubator-pekko/pull/957))
 * add dimap stream operator ([PR942](https://github.com/apache/incubator-pekko/pull/942))
 * add flatten stream operator ([PR937](https://github.com/apache/incubator-pekko/pull/937))
+* add flattenMerge stream operator ([PR945](https://github.com/apache/incubator-pekko/pull/945))
+* add foldWhile stream operator ([PR1012](https://github.com/apache/incubator-pekko/pull/1012))
 * add mapAsyncPartitioned / mapAsyncPartitionedUnordered stream operators ([PR561](https://github.com/apache/incubator-pekko/pull/561))
-* add mapWithResource stream operator ([PR931](https://github.com/apache/incubator-pekko/pull/931))
+* add mapWithResource stream operator ([PR931](https://github.com/apache/incubator-pekko/pull/931), [PR1053](https://github.com/apache/incubator-pekko/pull/1053))
 * add onErrorComplete stream operator ([PR913](https://github.com/apache/incubator-pekko/pull/913))
 * add support for `for` comprehensions ([PR935](https://github.com/apache/incubator-pekko/pull/935))
+* add Sink.exists operator ([PR990](https://github.com/apache/incubator-pekko/pull/990))
+* add Sink.forall operator ([PR989](https://github.com/apache/incubator-pekko/pull/989))
 
 [Add More Details]
 
